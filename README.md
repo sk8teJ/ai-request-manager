@@ -8,7 +8,6 @@
   <img alt="Google Gemini" src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
   <img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Educational project" src="https://img.shields.io/badge/Project-Educational-64748B?style=flat-square">
 </p>
 
 Система автоматизации обработки обращений с помощью **n8n, Google Gemini и Telegram**. Workflow принимает текстовые сообщения, классифицирует обращения, сохраняет результаты и направляет уведомления в зависимости от необходимости участия сотрудника.
